@@ -1,168 +1,168 @@
 {
-  "gerado_em": "2026-11-23T17:20:13-03:00",
+  "gerado_em": "2026-11-30T18:22:27-03:00",
   "versao_crawler": "1.2.0",
   "crawl_completo": false,
   "paginas": {
     "https://www.detran.sp.gov.br/detransp?id=detran_sp_home": {
-      "hash": "c3637aff4c3e07d0",
+      "hash": "2caa3ac2df77ac9b",
       "titulo": "O Detran-SP evoluiu\npara facilitar sua vida!",
       "categoria": "Outros conteudos",
-      "palavras": 984,
-      "capturado_em": "2026-11-23T15:55:17-03:00"
+      "palavras": 220,
+      "capturado_em": "2026-11-30T16:53:37-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos?id=todos_os_servicos": {
-      "hash": "2916920a95ce4a2f",
+      "hash": "12a3b25e1bfc5b2b",
       "titulo": "Todos os Serviços - Detran-SP",
       "categoria": "Servicos Digitais",
-      "palavras": 301,
-      "capturado_em": "2026-11-23T15:55:15-03:00"
+      "palavras": 303,
+      "capturado_em": "2026-11-30T16:53:37-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/habilitacao?id=habilitacao": {
-      "hash": "29d6cbb5703f700e",
+      "hash": "bd55c736b6704103",
       "titulo": "Habilitação - Detran-SP",
       "categoria": "Habilitacao (CNH)",
-      "palavras": 266,
-      "capturado_em": "2026-11-23T15:55:17-03:00"
+      "palavras": 278,
+      "capturado_em": "2026-11-30T16:53:37-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=veiculos": {
       "hash": "c4ed9decea037d13",
       "titulo": "Veículos - Detran-SP",
       "categoria": "Veiculos",
       "palavras": 241,
-      "capturado_em": "2026-11-23T15:55:27-03:00"
+      "capturado_em": "2026-11-30T16:53:46-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/infracoes?id=infracoes": {
-      "hash": "351c9f43966ce2d7",
+      "hash": "705dea07d28ae725",
       "titulo": "Infrações - Detran-SP",
       "categoria": "Infracoes e Multas",
       "palavras": 266,
-      "capturado_em": "2026-11-23T15:55:26-03:00"
+      "capturado_em": "2026-11-30T16:53:47-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/institucional?id=institucional": {
-      "hash": "851a48fbc1cd6f67",
+      "hash": "9eb103cd8967034e",
       "titulo": "Institucional - Detran-SP",
       "categoria": "Institucional",
-      "palavras": 375,
-      "capturado_em": "2026-11-23T15:55:39-03:00"
+      "palavras": 240,
+      "capturado_em": "2026-11-30T16:53:58-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=educacao": {
       "hash": "0a0393b2f6383033",
       "titulo": "Educacional - Detran-SP",
       "categoria": "Servicos Digitais",
       "palavras": 222,
-      "capturado_em": "2026-11-23T15:55:58-03:00"
+      "capturado_em": "2026-11-30T16:54:19-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=canais_de_comunicacao": {
       "hash": "c666462695f12a60",
       "titulo": "Canais de Comunicação - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 170,
-      "capturado_em": "2026-11-23T15:56:19-03:00"
+      "capturado_em": "2026-11-30T16:54:20-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=transparencia": {
       "hash": "545eef5f250240b2",
       "titulo": "Transparência - Detran-SP",
       "categoria": "Institucional",
       "palavras": 185,
-      "capturado_em": "2026-11-23T15:56:20-03:00"
+      "capturado_em": "2026-11-30T16:54:30-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=leiloes": {
       "hash": "d8c96cfcc9959734",
       "titulo": "Leilão - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 94,
-      "capturado_em": "2026-11-23T15:56:29-03:00"
+      "capturado_em": "2026-11-30T16:54:30-03:00"
     },
     "https://www.detran.sp.gov.br/sac": {
-      "hash": "688894d37eafcf7a",
+      "hash": "32eb4b6fb1a1f99d",
       "titulo": "SAC Detran-SP - Detran SP - SAC",
       "categoria": "Outros conteudos",
-      "palavras": 182,
-      "capturado_em": "2026-11-23T15:56:29-03:00"
+      "palavras": 177,
+      "capturado_em": "2026-11-30T16:54:29-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=sinistros_infosiga": {
       "hash": "068055984f3b3d25",
       "titulo": "Sinistros - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 178,
-      "capturado_em": "2026-11-23T15:56:30-03:00"
+      "capturado_em": "2026-11-30T16:54:40-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=veiculos_dados": {
       "hash": "fbf14153e3edf47f",
       "titulo": "Veículos - Detran-SP",
       "categoria": "Veiculos",
       "palavras": 88,
-      "capturado_em": "2026-11-23T15:56:39-03:00"
+      "capturado_em": "2026-11-30T16:54:40-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=habilitacao_dados": {
       "hash": "b6cb9c2279eb8f70",
       "titulo": "Habilitação - Detran-SP",
       "categoria": "Habilitacao (CNH)",
       "palavras": 69,
-      "capturado_em": "2026-11-23T15:56:39-03:00"
+      "capturado_em": "2026-11-30T16:54:40-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=infracoes_dados": {
       "hash": "a30822730553c391",
       "titulo": "Infrações - Detran-SP",
       "categoria": "Infracoes e Multas",
       "palavras": 66,
-      "capturado_em": "2026-11-23T15:56:39-03:00"
+      "capturado_em": "2026-11-30T16:54:51-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=normas": {
       "hash": "bfb7e70d4ce437ab",
       "titulo": "Normas - Detran-SP",
       "categoria": "Legislacao e Atos Normativos",
       "palavras": 77,
-      "capturado_em": "2026-11-23T15:56:49-03:00"
+      "capturado_em": "2026-11-30T16:54:50-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=participacao_social": {
       "hash": "def80a20bb6ffa3d",
       "titulo": "Participação Social - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 129,
-      "capturado_em": "2026-11-23T15:56:49-03:00"
+      "capturado_em": "2026-11-30T16:54:50-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=credenciados": {
       "hash": "a5f55d879b537724",
       "titulo": "Credenciados - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 86,
-      "capturado_em": "2026-11-23T15:56:49-03:00"
+      "capturado_em": "2026-11-30T16:55:00-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=regulados": {
       "hash": "b34a6da751521268",
       "titulo": "Fiscalização e Processos - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 68,
-      "capturado_em": "2026-11-23T15:56:59-03:00"
+      "capturado_em": "2026-11-30T16:55:01-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=portal_ead": {
       "hash": "7634be64c51a2d51",
       "titulo": "Portal EaD - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 86,
-      "capturado_em": "2026-11-23T15:56:59-03:00"
+      "capturado_em": "2026-11-30T16:55:01-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=educacao_campanhas": {
       "hash": "1a7a9d46b997e747",
       "titulo": "Campanhas - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 71,
-      "capturado_em": "2026-11-23T15:56:59-03:00"
+      "capturado_em": "2026-11-30T16:55:11-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=parcerias_e_repositorio": {
       "hash": "485cdee9bb53451a",
       "titulo": "Parcerias e Repositório - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 84,
-      "capturado_em": "2026-11-23T15:57:09-03:00"
+      "capturado_em": "2026-11-30T16:55:10-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=programas_educativos": {
       "hash": "5e6f8503e466e420",
       "titulo": "Programas Educativos - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 140,
-      "capturado_em": "2026-11-23T15:57:09-03:00"
+      "capturado_em": "2026-11-30T16:55:11-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_registrar_veiculo_0km": {
       "hash": "058a65a8d5bb0d13",
@@ -172,347 +172,347 @@
       "capturado_em": "2026-09-14T10:36:21-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_transferir_veiculo": {
-      "hash": "9e74b859fe094ca3",
+      "hash": "2675e9516acb6957",
       "titulo": "Transferir Veículo",
       "categoria": "Veiculos",
       "palavras": 1046,
-      "capturado_em": "2026-11-23T15:57:19-03:00"
+      "capturado_em": "2026-11-30T16:55:22-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_consultar_debitos_restricoes": {
-      "hash": "38f7798b92faddce",
+      "hash": "27dcf5a25fc5850f",
       "titulo": "Consultar Débitos e Restrições",
       "categoria": "Veiculos",
       "palavras": 662,
-      "capturado_em": "2026-11-23T15:57:20-03:00"
+      "capturado_em": "2026-11-30T16:55:22-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_realizar_licenciamento_anual": {
-      "hash": "ca795185accb5071",
+      "hash": "8e906c8b442ae28f",
       "titulo": "Realizar o Licenciamento Anual",
       "categoria": "Veiculos",
-      "palavras": 1008,
-      "capturado_em": "2026-09-21T10:34:43-03:00"
+      "palavras": 1109,
+      "capturado_em": "2026-11-30T16:55:34-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_solicitar_placa_do_veiculo": {
-      "hash": "c110b691230787f9",
+      "hash": "a46542531a2eb6f6",
       "titulo": "Solicitar Placa do Veículo",
       "categoria": "Veiculos",
       "palavras": 961,
-      "capturado_em": "2026-11-23T15:57:29-03:00"
+      "capturado_em": "2026-11-30T16:55:33-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_imprimir_licenciamento_digital_crlve": {
-      "hash": "068f5fc5b3ef12f3",
+      "hash": "2cae1b0b19651425",
       "titulo": "Imprimir Licenciamento Digital (CRLV-e) - Pessoa Jurídica",
       "categoria": "Veiculos",
       "palavras": 570,
-      "capturado_em": "2026-11-23T15:57:30-03:00"
+      "capturado_em": "2026-11-30T16:55:32-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_renovar_cnh": {
-      "hash": "b18fe7a0bb3303f6",
+      "hash": "f126c606d4d0bb0e",
       "titulo": "Renovar CNH",
       "categoria": "Habilitacao (CNH)",
       "palavras": 1366,
-      "capturado_em": "2026-11-23T15:57:30-03:00"
+      "capturado_em": "2026-11-30T16:55:45-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_imprimir_cnh": {
-      "hash": "210e567ce234989b",
+      "hash": "878f14c61ad5eedc",
       "titulo": "Imprimir CNH (Beta)",
       "categoria": "Habilitacao (CNH)",
       "palavras": 406,
-      "capturado_em": "2026-11-23T15:57:40-03:00"
+      "capturado_em": "2026-11-30T16:55:43-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_solicitar_cnh_definitiva": {
-      "hash": "d94c0302b91a8ef9",
+      "hash": "b4e966ea796b60ad",
       "titulo": "Solicitar CNH Definitiva",
       "categoria": "Habilitacao (CNH)",
       "palavras": 896,
-      "capturado_em": "2026-11-23T15:57:40-03:00"
+      "capturado_em": "2026-11-30T16:55:44-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_iniciar_processo_primeira_habilitacao": {
-      "hash": "4f9f499e90cdf0ec",
-      "titulo": "Iniciar Processo de 1ª Habilitação",
+      "hash": "6a7b7002888f924b",
+      "titulo": "Iniciar Primeira Habilitação (Beta)",
       "categoria": "Habilitacao (CNH)",
-      "palavras": 2137,
-      "capturado_em": "2026-11-23T15:57:40-03:00"
+      "palavras": 859,
+      "capturado_em": "2026-11-30T16:55:56-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_agendar_exame_pratico_de_direcao_veicular": {
-      "hash": "386f3f9034e5f1c0",
+      "hash": "c529478226d5fa7c",
       "titulo": "Agendar ou Cancelar Exame Prático de Direção Veicular",
       "categoria": "Habilitacao (CNH)",
       "palavras": 1278,
-      "capturado_em": "2026-11-23T15:57:50-03:00"
+      "capturado_em": "2026-11-30T16:55:55-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_agendar_ou_cancelar_exame_teorico": {
-      "hash": "79a753ac6cfe2ad8",
+      "hash": "5c07f17f02ec7a30",
       "titulo": "Agendar ou Cancelar Exame Teórico",
       "categoria": "Habilitacao (CNH)",
       "palavras": 1065,
-      "capturado_em": "2026-11-23T15:57:50-03:00"
+      "capturado_em": "2026-11-30T16:55:55-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_consultar_multas": {
-      "hash": "81c067d7921f9f7e",
+      "hash": "2eb8e5e45718bdd2",
       "titulo": "Serviços de Infrações",
       "categoria": "Infracoes e Multas",
       "palavras": 479,
-      "capturado_em": "2026-11-23T15:57:50-03:00"
+      "capturado_em": "2026-11-30T16:56:08-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_apresentar_defesa_previa_autuacao": {
-      "hash": "823d7fb30d797e76",
+      "hash": "06f22c9bd3544f57",
       "titulo": "Apresentar Defesa Prévia da Autuação",
       "categoria": "Servicos Digitais",
       "palavras": 1014,
-      "capturado_em": "2026-11-23T15:58:00-03:00"
+      "capturado_em": "2026-11-30T16:56:06-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_apresentar_recurso_contra_penalidade_de_multa_jari": {
-      "hash": "5389b4d873dd20af",
+      "hash": "4757887beb0f460b",
       "titulo": "Apresentar Recurso de Multa em 1ª Instância (Jari)",
       "categoria": "Infracoes e Multas",
       "palavras": 724,
-      "capturado_em": "2026-11-23T15:58:00-03:00"
+      "capturado_em": "2026-11-30T16:56:08-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_indicar_real_condutor_infrator_veiculo_de_pessoa_juridica": {
-      "hash": "b9c2654d6d33c5f4",
+      "hash": "32a893184d884ce1",
       "titulo": "Indicar Real Condutor Infrator Veículo de Pessoa Jurídica",
       "categoria": "Veiculos",
       "palavras": 520,
-      "capturado_em": "2026-11-23T15:58:00-03:00"
+      "capturado_em": "2026-11-30T16:56:17-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_liberar_veiculo": {
       "hash": "a957fb003a453ff7",
       "titulo": "Liberar Veículo",
       "categoria": "Veiculos",
       "palavras": 890,
-      "capturado_em": "2026-11-23T15:58:10-03:00"
+      "capturado_em": "2026-11-30T16:56:18-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_cumprir_ordem_judicial": {
-      "hash": "b12bf061865ff324",
+      "hash": "9e2b94cba8ea5548",
       "titulo": "Protocolar Ordem Judicial",
       "categoria": "Infracoes e Multas",
       "palavras": 708,
-      "capturado_em": "2026-11-23T15:58:10-03:00"
+      "capturado_em": "2026-11-30T16:56:18-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_realizar_inscricao_para_curso_especializado_de_motofrete": {
-      "hash": "7b0267d795f273c2",
+      "hash": "c6e206131e3c581b",
       "titulo": "Realizar Inscrição para Curso Especializado de Motofrete",
       "categoria": "Servicos Digitais",
       "palavras": 343,
-      "capturado_em": "2026-11-23T15:58:10-03:00"
+      "capturado_em": "2026-11-30T16:56:28-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_realizar_inscricao_para_curso_especializado_de_mototaxi": {
-      "hash": "bf70dcb3617f81e2",
+      "hash": "a9415009316ddf74",
       "titulo": "Realizar Inscrição para Curso Especializado de Mototáxi",
       "categoria": "Servicos Digitais",
       "palavras": 341,
-      "capturado_em": "2026-11-23T15:58:20-03:00"
+      "capturado_em": "2026-11-30T16:56:27-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_fazer_inscricao_no_curso_de_reciclagem": {
-      "hash": "c03e8a6439a15262",
+      "hash": "21fb1dafa5f9b86f",
       "titulo": "Fazer Inscrição no Curso de Reciclagem",
       "categoria": "Servicos Digitais",
       "palavras": 520,
-      "capturado_em": "2026-11-23T15:58:21-03:00"
+      "capturado_em": "2026-11-30T16:56:39-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_emitir_certidao_de_cursos_de_capacitacao": {
-      "hash": "f01f81f529569d36",
+      "hash": "b4b3be9a4779accd",
       "titulo": "Emitir Certidão de Cursos de Capacitação",
       "categoria": "Servicos Digitais",
       "palavras": 171,
-      "capturado_em": "2026-11-23T15:58:20-03:00"
+      "capturado_em": "2026-11-30T16:56:29-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_solicitar_relatorio_de_aulas_teoricas_e_praticas": {
-      "hash": "d4b90f2d3b3e95cf",
+      "hash": "b41593e9dfe5994e",
       "titulo": "Solicitar Relatório de Aulas Teóricas e Práticas",
       "categoria": "Servicos Digitais",
       "palavras": 267,
-      "capturado_em": "2026-11-23T15:58:30-03:00"
+      "capturado_em": "2026-11-30T16:56:38-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=estrutura_organizacional": {
       "hash": "5f8550b6ba9694c8",
       "titulo": "Organograma",
       "categoria": "Institucional",
       "palavras": 648,
-      "capturado_em": "2026-11-23T15:58:31-03:00"
+      "capturado_em": "2026-11-30T16:56:39-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=estrategia_institucional_home": {
       "hash": "3b2d9d68347b2f84",
       "titulo": "INTRODUÇÃO",
       "categoria": "Institucional",
       "palavras": 270,
-      "capturado_em": "2026-11-23T15:58:30-03:00"
+      "capturado_em": "2026-11-30T16:56:50-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=autoridades_agendas_publicas": {
       "hash": "011c54da0fa0320d",
       "titulo": "Autoridades e Agendas Públicas - Detran-SP",
       "categoria": "Institucional",
       "palavras": 2351,
-      "capturado_em": "2026-11-23T15:58:41-03:00"
+      "capturado_em": "2026-11-30T16:56:49-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=competencias": {
       "hash": "f16d63dffac297ae",
       "titulo": "Competências - Detran-SP",
       "categoria": "Institucional",
       "palavras": 413,
-      "capturado_em": "2026-11-23T15:58:40-03:00"
+      "capturado_em": "2026-11-30T16:56:49-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=enderecos_contatos": {
       "hash": "fa71184dd6b05f2b",
       "titulo": "Endereços e Contatos - Detran-SP",
       "categoria": "Unidades e Atendimento",
       "palavras": 124,
-      "capturado_em": "2026-11-23T15:58:41-03:00"
+      "capturado_em": "2026-11-30T16:57:01-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=seguranca_viaria": {
       "hash": "5d5d9acbde426d36",
       "titulo": "Segurança Viária - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 792,
-      "capturado_em": "2026-11-23T15:58:50-03:00"
+      "capturado_em": "2026-11-30T16:57:00-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=perguntas_frequentes_faq": {
-      "hash": "e1988a483a513707",
+      "hash": "d1d0eddef7492aa9",
       "titulo": "Perguntas Frequentes - Detran-SP",
       "categoria": "Outros conteudos",
-      "palavras": 552,
-      "capturado_em": "2026-11-23T15:58:50-03:00"
+      "palavras": 2100,
+      "capturado_em": "2026-11-30T16:57:01-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=sic": {
       "hash": "64fde067a3076dc4",
       "titulo": "Serviço de Informação ao Cidadão - SIC - Detran-SP",
       "categoria": "Servicos Digitais",
       "palavras": 332,
-      "capturado_em": "2026-11-23T15:59:00-03:00"
+      "capturado_em": "2026-11-30T16:57:10-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=lgpd": {
       "hash": "fd4584343a1a5a67",
       "titulo": "Lei Geral de Proteção de Dados - LGPD - Detran-SP",
       "categoria": "Institucional",
       "palavras": 111,
-      "capturado_em": "2026-11-23T15:59:00-03:00"
+      "capturado_em": "2026-11-30T16:57:11-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=ouvidoria": {
       "hash": "e70fb50e538d13ef",
       "titulo": "Ouvidoria Detran-SP - Detran-SP",
       "categoria": "Unidades e Atendimento",
       "palavras": 374,
-      "capturado_em": "2026-11-23T15:59:00-03:00"
+      "capturado_em": "2026-11-30T16:57:21-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=sala_imprensa": {
-      "hash": "60c4d55758ab3a4a",
+      "hash": "ccd3d2d1cd11f27b",
       "titulo": "Imprensa - Detran-SP",
       "categoria": "Outros conteudos",
-      "palavras": 219,
-      "capturado_em": "2026-11-23T15:59:11-03:00"
+      "palavras": 281,
+      "capturado_em": "2026-11-30T16:57:21-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=servidores_publicos_funcionarios": {
       "hash": "c34598fd499c9bff",
       "titulo": "Servidores e Funcionários Públicos - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 157,
-      "capturado_em": "2026-11-23T15:59:10-03:00"
+      "capturado_em": "2026-11-30T16:57:21-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=programas_acoes": {
       "hash": "5cc24639ed6a5832",
       "titulo": "Programas e Ações - Detran-SP",
       "categoria": "Institucional",
       "palavras": 583,
-      "capturado_em": "2026-11-23T15:59:10-03:00"
+      "capturado_em": "2026-11-30T16:57:31-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/licitacoes?id=licitacao_category&sys_id=48a3abce87c1aa1422bdc9530cbb3581": {
       "hash": "05fc799b01b4d875",
       "titulo": "Categoria Licitação - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 408,
-      "capturado_em": "2026-11-23T15:59:20-03:00"
+      "capturado_em": "2026-11-30T16:57:30-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=licitacoes_contratacoes_diretas_e_contratos": {
       "hash": "81759b52ff26a41e",
       "titulo": "Licitações, Contratações Diretas e Contratos - Detran-SP",
       "categoria": "Institucional",
       "palavras": 97,
-      "capturado_em": "2026-11-23T15:59:20-03:00"
+      "capturado_em": "2026-11-30T16:57:31-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=convenios_repasses_transferencias": {
       "hash": "938a5bcb88df0e50",
       "titulo": "Convênios, Repasses e Transferências - Detran-SP",
       "categoria": "Veiculos",
       "palavras": 125,
-      "capturado_em": "2026-11-23T16:57:48-03:00"
+      "capturado_em": "2026-11-30T17:35:12-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=dados_abertos": {
       "hash": "ca79b07c4eb27419",
       "titulo": "Dados Abertos - Detran-SP",
       "categoria": "Institucional",
       "palavras": 171,
-      "capturado_em": "2026-11-23T15:59:30-03:00"
+      "capturado_em": "2026-11-30T16:57:41-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=editais_retirada_veiculo": {
-      "hash": "1eb0dcf7487320fb",
+      "hash": "3dbf240eff1532d1",
       "titulo": "Editais de Notificação para Retirada de Veículos - Detran-SP",
       "categoria": "Veiculos",
-      "palavras": 905,
-      "capturado_em": "2026-11-23T15:59:29-03:00"
+      "palavras": 878,
+      "capturado_em": "2026-11-30T16:57:40-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=editais_leilao": {
-      "hash": "3f12629a72ab856f",
+      "hash": "19a2031d81f20b92",
       "titulo": "Editais de Leilão - Detran-SP",
       "categoria": "Outros conteudos",
-      "palavras": 1057,
-      "capturado_em": "2026-11-23T15:59:30-03:00"
+      "palavras": 1084,
+      "capturado_em": "2026-11-30T16:57:50-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=editais_pos_leilao": {
       "hash": "906fa683635c3099",
       "titulo": "Editais de Notificação Pós-Leilão - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 251,
-      "capturado_em": "2026-11-23T15:59:40-03:00"
+      "capturado_em": "2026-11-30T16:57:51-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_consultar_fila_de_leiloeiros_e_avaliadores": {
-      "hash": "47943bea606b2a54",
+      "hash": "ca32e25fa1a3f9cf",
       "titulo": "Consultar Fila de Leiloeiros e Avaliadores",
       "categoria": "Servicos Digitais",
       "palavras": 166,
-      "capturado_em": "2026-11-23T15:59:40-03:00"
+      "capturado_em": "2026-11-30T16:57:51-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=leis_decretos": {
-      "hash": "56c51f7aa10730d6",
+      "hash": "f47e40491ff08f1e",
       "titulo": "Leis e Decretos - Detran-SP",
       "categoria": "Legislacao e Atos Normativos",
-      "palavras": 833,
-      "capturado_em": "2026-11-23T16:00:17-03:00"
+      "palavras": 854,
+      "capturado_em": "2026-11-30T16:58:24-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=conselhos_de_transito": {
       "hash": "608d255a3d32ccb1",
       "titulo": "Conselhos de Trânsito - Detran-SP",
       "categoria": "Legislacao e Atos Normativos",
       "palavras": 49,
-      "capturado_em": "2026-11-23T16:00:16-03:00"
+      "capturado_em": "2026-11-30T16:58:24-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=orgaos_executivos_de_transito": {
       "hash": "6f35c08d270fe0e0",
       "titulo": "Órgãos Executivos de Trânsito - Detran-SP",
       "categoria": "Legislacao e Atos Normativos",
       "palavras": 48,
-      "capturado_em": "2026-11-23T16:00:15-03:00"
+      "capturado_em": "2026-11-30T16:58:35-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=consulta_publica": {
-      "hash": "67e7feed2506ea74",
+      "hash": "81f706af50461f73",
       "titulo": "Consultas Públicas - Detran-SP",
       "categoria": "Outros conteudos",
-      "palavras": 387,
-      "capturado_em": "2026-11-23T16:00:27-03:00"
+      "palavras": 421,
+      "capturado_em": "2026-11-30T16:58:36-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=avalicacao_servicos_publicos": {
       "hash": "c0869d3008745d07",
       "titulo": "Avaliação dos Serviços Públicos - Detran-SP",
       "categoria": "Servicos Digitais",
       "palavras": 151,
-      "capturado_em": "2026-11-23T16:00:27-03:00"
+      "capturado_em": "2026-11-30T16:58:36-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_consultar_os_agentes_e_empresas_reguladas": {
       "hash": "502a8a4f71d04818",
       "titulo": "Consulta de Agentes Regulados - Detran-SP",
       "categoria": "Servicos Digitais",
       "palavras": 348,
-      "capturado_em": "2026-11-23T16:00:27-03:00"
+      "capturado_em": "2026-11-30T16:58:47-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=consulta_despachantes_credenciados": {
       "hash": "75e44f1b15e8d49d",
@@ -529,46 +529,46 @@
       "capturado_em": "2026-11-23T16:00:39-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=informacoes_renave": {
-      "hash": "f24a812ace1af079",
+      "hash": "b5b8f1bf5c6fe41b",
       "titulo": "Informações RENAVE - Detran-SP",
       "categoria": "Outros conteudos",
-      "palavras": 734,
-      "capturado_em": "2026-11-23T16:00:36-03:00"
+      "palavras": 762,
+      "capturado_em": "2026-11-30T16:58:59-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=noticias_campanhas": {
       "hash": "64542c8959815b50",
       "titulo": "Notícias e Campanhas - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 44,
-      "capturado_em": "2026-11-23T16:00:49-03:00"
+      "capturado_em": "2026-11-30T16:58:58-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=parcerias_educacao_transito": {
       "hash": "4b49d3b73e267882",
       "titulo": "Parcerias em Educação para o Trânsito - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 96,
-      "capturado_em": "2026-11-23T16:00:49-03:00"
+      "capturado_em": "2026-11-30T16:58:58-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=repositorio_educacional": {
       "hash": "99720cc875eb536a",
       "titulo": "Repositório Educacional - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 204,
-      "capturado_em": "2026-11-23T16:00:49-03:00"
+      "capturado_em": "2026-11-30T16:59:10-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_educacao_viaria_vital": {
-      "hash": "87bd5ca78231ccc1",
+      "hash": "d6bdd7fbf17854d6",
       "titulo": "Educação Viária é Vital",
       "categoria": "Servicos Digitais",
       "palavras": 231,
-      "capturado_em": "2026-11-23T16:00:58-03:00"
+      "capturado_em": "2026-11-30T16:59:09-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=segurancaviaria": {
       "hash": "4a8cb7ed1178791d",
       "titulo": "Seguranca Viária - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 671,
-      "capturado_em": "2026-11-23T16:01:00-03:00"
+      "capturado_em": "2026-11-30T16:59:10-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=noticia&sys_kb_id=bbb8b62a3b710fd068de99b693e45a58": {
       "hash": "dcfc83a6651c912d",
@@ -578,11 +578,11 @@
       "capturado_em": "2026-10-05T12:36:03-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=noticias": {
-      "hash": "539821246c30c64b",
+      "hash": "f103195908992ae8",
       "titulo": "Notícias - Detran-SP",
       "categoria": "Outros conteudos",
-      "palavras": 245,
-      "capturado_em": "2026-11-23T16:01:41-03:00"
+      "palavras": 252,
+      "capturado_em": "2026-11-30T16:59:34-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/licitacoes?id=licitacao_category&sys_id=dde9203233ee2210cd8381ac4f5c7b2a": {
       "hash": "09e6fd6cdf69129c",
@@ -603,21 +603,21 @@
       "titulo": "Aviso de Privacidade do Site - Detran-SP",
       "categoria": "Institucional",
       "palavras": 2530,
-      "capturado_em": "2026-11-23T16:01:51-03:00"
+      "capturado_em": "2026-11-30T16:59:44-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos?id=consultas": {
       "hash": "5f8dcaca881c0118",
       "titulo": "Consultas - Detran-SP",
       "categoria": "Servicos Digitais",
       "palavras": 234,
-      "capturado_em": "2026-11-23T16:05:54-03:00"
+      "capturado_em": "2026-11-30T17:04:12-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos?id=carta_de_servico_acompanhar_emissao_da_cnh_ou_pid_e_rastreio_pelos_correios": {
-      "hash": "a51eebf0cc3a3d8b",
+      "hash": "77289e10ba70dc47",
       "titulo": "Acompanhar Emissão da CNH ou PID e Rastreio pelos Correios",
       "categoria": "Habilitacao (CNH)",
       "palavras": 333,
-      "capturado_em": "2026-11-23T16:06:04-03:00"
+      "capturado_em": "2026-11-30T17:04:12-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos?id=carta_de_servico_emitir_2via_cnh": {
       "hash": "d416c5725e789eda",
@@ -627,109 +627,109 @@
       "capturado_em": "2026-10-26T11:11:26-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos?id=carta_de_servico_live": {
-      "hash": "52caac355893f186",
+      "hash": "f874d776ff4472db",
       "titulo": "Liberar de Imediato o Veículo (LIVE)",
       "categoria": "Veiculos",
       "palavras": 611,
-      "capturado_em": "2026-11-23T16:06:04-03:00"
+      "capturado_em": "2026-11-30T17:04:12-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos?id=carta_de_servico_consultar_servicos_de_cnh": {
-      "hash": "566294e1c5ce95d5",
+      "hash": "cafebf7d76b80305",
       "titulo": "Consultar Serviços de CNH",
       "categoria": "Habilitacao (CNH)",
       "palavras": 3223,
-      "capturado_em": "2026-11-23T16:06:04-03:00"
+      "capturado_em": "2026-11-30T17:04:22-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos?id=carta_de_servico_alterar_endereco_cnh_veiculo": {
-      "hash": "672ba0d5fd4f095f",
+      "hash": "8ac214588db40ba2",
       "titulo": "Alterar Endereço da CNH ou do Veículo",
       "categoria": "Habilitacao (CNH)",
       "palavras": 611,
-      "capturado_em": "2026-11-23T16:06:14-03:00"
+      "capturado_em": "2026-11-30T17:04:22-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/habilitacao?id=carta_de_servico_acessar_servicos_de_primeira_habilitacao": {
-      "hash": "caa869a39f8438bb",
+      "hash": "a83eceade405a797",
       "titulo": "Acessar Serviços de 1ª Habilitação",
       "categoria": "Habilitacao (CNH)",
       "palavras": 1903,
-      "capturado_em": "2026-11-23T16:10:28-03:00"
+      "capturado_em": "2026-11-30T17:08:50-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/habilitacao?id=carta_de_servico_realizar_simulado_prova_teorica": {
-      "hash": "c6dd319d630a8596",
+      "hash": "3ed1dfe29621b79f",
       "titulo": "Realizar Simulado da Prova Teórica",
       "categoria": "Habilitacao (CNH)",
       "palavras": 236,
-      "capturado_em": "2026-11-23T16:10:38-03:00"
+      "capturado_em": "2026-11-30T17:08:49-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/habilitacao?id=carta_de_servico_validar_curso_teorico_cnh_do_brasil_no_detran_sp": {
-      "hash": "18caf5c07c1067bc",
+      "hash": "0d3d61b96a721286",
       "titulo": "Validar Curso Teórico da CNH do Brasil no Detran-SP",
       "categoria": "Habilitacao (CNH)",
       "palavras": 386,
-      "capturado_em": "2026-11-23T16:10:38-03:00"
+      "capturado_em": "2026-11-30T17:08:50-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/habilitacao?id=carta_de_servico_emitir_certidao_pontos_cnh": {
-      "hash": "b84e9c8e4adb95b1",
+      "hash": "3a077d37600e9537",
       "titulo": "Emitir Certidão de Pontos da CNH",
       "categoria": "Habilitacao (CNH)",
       "palavras": 178,
-      "capturado_em": "2026-11-23T16:10:38-03:00"
+      "capturado_em": "2026-11-30T17:09:00-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/habilitacao?id=carta_de_servico_consultar_ou_apresentar_defesa_ou_recurso_de_suspensao_ou_cassacao_da_cnh": {
-      "hash": "c656609e8e7abc50",
+      "hash": "3c83028a24b86e79",
       "titulo": "Apresentar Defesa ou Recurso de Suspensão ou Cassação da CNH",
       "categoria": "Habilitacao (CNH)",
-      "palavras": 875,
-      "capturado_em": "2026-11-23T16:10:48-03:00"
+      "palavras": 885,
+      "capturado_em": "2026-11-30T17:09:00-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/habilitacao?id=carta_de_servico_incluir_ear_cnh": {
-      "hash": "8d0c3a068009a2a6",
+      "hash": "2d3a33bf177bdb1f",
       "titulo": "Incluir EAR (Exerce Atividade Remunerada) na CNH",
       "categoria": "Habilitacao (CNH)",
       "palavras": 819,
-      "capturado_em": "2026-11-23T16:10:48-03:00"
+      "capturado_em": "2026-11-30T17:09:00-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=carta_de_servico_acompanhar_servicos_de_veiculos": {
-      "hash": "980f177cd30ff702",
+      "hash": "be23d9c45324f9c8",
       "titulo": "Acompanhar Serviços de Veículos",
       "categoria": "Veiculos",
       "palavras": 326,
-      "capturado_em": "2026-11-23T16:14:55-03:00"
+      "capturado_em": "2026-11-30T17:13:16-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=carta_de_servico_liberar_veiculos_sem_registro": {
-      "hash": "8f3ad334c6eb5d1a",
+      "hash": "5c997bb9721eece3",
       "titulo": "Liberar Veículos Sem Registro",
       "categoria": "Veiculos",
       "palavras": 1388,
-      "capturado_em": "2026-11-23T16:15:06-03:00"
+      "capturado_em": "2026-11-30T17:13:28-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=carta_de_servico_solicitar_estampagem_placa": {
-      "hash": "b453ea7708adedce",
+      "hash": "7caa008bf22f0bb8",
       "titulo": "Solicitar 2ª Via de Placa",
       "categoria": "Veiculos",
       "palavras": 560,
-      "capturado_em": "2026-11-23T16:15:05-03:00"
+      "capturado_em": "2026-11-30T17:13:27-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=carta_de_servico_transferir_localidade_veiculo_registrado_em_outro_estado": {
-      "hash": "93592a27c9c892fb",
+      "hash": "2d308e92c88a4a6e",
       "titulo": "Transferir Localidade de Veículo Registrado em Outro Estado",
       "categoria": "Veiculos",
-      "palavras": 1668,
-      "capturado_em": "2026-11-23T16:15:05-03:00"
+      "palavras": 1690,
+      "capturado_em": "2026-11-30T17:13:39-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=carta_de_servico_solicitar_pesquisar_gravame_de_veiculo": {
-      "hash": "f4dfea695a35a7cf",
+      "hash": "a5bdc6f9bbbfc270",
       "titulo": "Pesquisar Gravame de Veículo",
       "categoria": "Veiculos",
       "palavras": 193,
-      "capturado_em": "2026-11-23T16:15:15-03:00"
+      "capturado_em": "2026-11-30T17:13:38-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=carta_de_servico_atualizar_placa_do_veiculo_para_o_padrao_mercosul": {
-      "hash": "2983b65c2d569878",
+      "hash": "749b3a21d30e3f88",
       "titulo": "Atualizar Placa do Veículo para o Padrão Mercosul",
       "categoria": "Veiculos",
       "palavras": 632,
-      "capturado_em": "2026-11-23T16:15:15-03:00"
+      "capturado_em": "2026-11-30T17:13:38-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=carta_de_servico_gestao_de_procuracoes": {
       "hash": "be1d358ce4f9ad2a",
@@ -739,46 +739,46 @@
       "capturado_em": "2026-11-02T14:06:58-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/infracoes?id=carta_de_servico_liberar_veiculo_recolhido_pelo_detransp": {
-      "hash": "d5b83e145eeac543",
+      "hash": "5f559564e903f4e2",
       "titulo": "Liberar Veículo Recolhido",
       "categoria": "Veiculos",
       "palavras": 602,
-      "capturado_em": "2026-11-23T16:19:56-03:00"
+      "capturado_em": "2026-11-30T17:18:03-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/infracoes?id=carta_de_servico_apresentar_recurso_contra_penalidade_de_multa_cetran": {
-      "hash": "411c5359663a5d51",
+      "hash": "1cce1ea2c2224915",
       "titulo": "Apresentar Recurso de Multa em 2ª Instância (Cetran)",
       "categoria": "Infracoes e Multas",
       "palavras": 703,
-      "capturado_em": "2026-11-23T16:20:06-03:00"
+      "capturado_em": "2026-11-30T17:18:02-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/infracoes?id=carta_de_servico_consultar_e_regularizar_situacao_da_cnh": {
-      "hash": "d322e6b6bf322cf9",
-      "titulo": "Consultar e regularizar situação da CNH",
+      "hash": "1a2228ee13cf9a50",
+      "titulo": "Consultar e Regularizar Situação da CNH",
       "categoria": "Habilitacao (CNH)",
       "palavras": 2125,
-      "capturado_em": "2026-11-23T16:20:06-03:00"
+      "capturado_em": "2026-11-30T17:18:02-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/infracoes?id=carta_de_servico_solicitar_retirada_de_pertences_pessoais_de_veiculo_recolhido": {
-      "hash": "65a3010702754a88",
+      "hash": "870839b3080ff90f",
       "titulo": "Solicitar Retirada de Pertences Pessoais de Veículo Recolhido",
       "categoria": "Veiculos",
       "palavras": 432,
-      "capturado_em": "2026-11-23T16:20:07-03:00"
+      "capturado_em": "2026-11-30T17:18:13-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/infracoes?id=carta_de_servico_solicitar_saldo_remanescente_de_veiculo_de_leilao": {
-      "hash": "1f0e10969e94a8da",
+      "hash": "a0c8673d545f8cca",
       "titulo": "Solicitar Saldo Remanescente de Veículo de Leilão",
       "categoria": "Veiculos",
       "palavras": 371,
-      "capturado_em": "2026-11-23T16:20:17-03:00"
+      "capturado_em": "2026-11-30T17:18:12-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/infracoes?id=carta_de_servico_pagar_multa_por_atraso_de_toxicologico": {
-      "hash": "fa1860d7c6ff01ec",
+      "hash": "3df47125a5443791",
       "titulo": "Pagar Multa por Atraso de Toxicológico",
       "categoria": "Infracoes e Multas",
       "palavras": 276,
-      "capturado_em": "2026-11-23T16:20:16-03:00"
+      "capturado_em": "2026-11-30T17:18:13-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico": {
       "hash": "11a3981abe6f8f8a",
@@ -802,102 +802,102 @@
       "capturado_em": "2026-09-21T11:11:51-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos/educacao?id=carta_de_servico_realizar_especializacao_para_transporte_de_emergencia": {
-      "hash": "9c21d5534601bf2a",
+      "hash": "bce7ce012477e2d6",
       "titulo": "Realizar Especialização para Transporte de Emergência",
       "categoria": "Servicos Digitais",
       "palavras": 506,
-      "capturado_em": "2026-11-23T16:32:27-03:00"
+      "capturado_em": "2026-11-30T17:26:27-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos/educacao?id=carta_de_servico_realizar_especializacao_para_transporte_de_produtos_perigosos": {
-      "hash": "ab36ece90f12b7dc",
+      "hash": "2cfa6a28309c5767",
       "titulo": "Realizar Especialização para Transporte de Produtos Perigosos",
       "categoria": "Servicos Digitais",
       "palavras": 554,
-      "capturado_em": "2026-11-23T16:32:26-03:00"
+      "capturado_em": "2026-11-30T17:26:38-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos/educacao?id=carta_de_servico_realizar_curso_para_instrutor_de_transito": {
-      "hash": "abd1e3cb35f68147",
+      "hash": "3b8330590e78628d",
       "titulo": "Realizar Curso para Instrutor de Trânsito",
       "categoria": "Servicos Digitais",
       "palavras": 347,
-      "capturado_em": "2026-11-23T16:32:26-03:00"
+      "capturado_em": "2026-11-30T17:26:38-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos/educacao?id=carta_de_servico_realizar_especializacao_para_transporte_de_carga_indivisivel": {
-      "hash": "f739115ff0a4415b",
+      "hash": "c05e853da4916262",
       "titulo": "Realizar Especialização para Transporte de Carga Indivisível",
       "categoria": "Servicos Digitais",
       "palavras": 542,
-      "capturado_em": "2026-11-23T16:32:37-03:00"
+      "capturado_em": "2026-11-30T17:26:38-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos/educacao?id=carta_de_servico_solicitar_abertura_diaria_turmas_especializados": {
-      "hash": "6693dc5669198b62",
+      "hash": "517d3801f6db5af1",
       "titulo": "Solicitar Abertura Diária de Turmas (Especializados)",
       "categoria": "Servicos Digitais",
       "palavras": 385,
-      "capturado_em": "2026-11-23T16:32:37-03:00"
+      "capturado_em": "2026-11-30T17:26:49-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos/educacao?id=carta_de_servico_realizar_especializacao_para_transporte_de_escolares": {
-      "hash": "d94ace751140cc3d",
+      "hash": "7ed8e698b08685e6",
       "titulo": "Realizar Especialização para Transporte de Escolares",
       "categoria": "Servicos Digitais",
       "palavras": 487,
-      "capturado_em": "2026-11-23T16:32:37-03:00"
+      "capturado_em": "2026-11-30T17:26:49-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=receitas_despesas": {
       "hash": "e44544df4d8f6707",
       "titulo": "Receitas e Despesas - Detran-SP",
       "categoria": "Institucional",
       "palavras": 492,
-      "capturado_em": "2026-11-23T16:57:49-03:00"
+      "capturado_em": "2026-11-30T17:35:02-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=recursos_jari": {
-      "hash": "aa85b5674664a5dc",
+      "hash": "275765ebf9b902bc",
       "titulo": "Recursos - JARI - Detran-SP",
       "categoria": "Infracoes e Multas",
       "palavras": 582,
-      "capturado_em": "2026-11-23T16:57:49-03:00"
+      "capturado_em": "2026-11-30T17:35:02-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=normas": {
       "hash": "6a8fb0f10ffe24d2",
       "titulo": "Normas - Detran SP - SAC",
       "categoria": "Legislacao e Atos Normativos",
       "palavras": 77,
-      "capturado_em": "2026-11-23T17:01:57-03:00"
+      "capturado_em": "2026-11-30T17:39:05-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=cetran_sp": {
       "hash": "dc386d25fd638e9f",
       "titulo": "Cetran-SP - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 218,
-      "capturado_em": "2026-11-23T17:17:28-03:00"
+      "capturado_em": "2026-11-30T17:55:15-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=jari": {
       "hash": "46b3334667708e71",
       "titulo": "JARI - Detran-SP",
       "categoria": "Infracoes e Multas",
       "palavras": 233,
-      "capturado_em": "2026-11-23T17:17:28-03:00"
+      "capturado_em": "2026-11-30T17:55:15-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=canais_de_comunicacao": {
       "hash": "351de7feb8ff96ee",
       "titulo": "Canais de Comunicação - Detran SP - SAC",
       "categoria": "Outros conteudos",
       "palavras": 170,
-      "capturado_em": "2026-11-23T17:05:36-03:00"
+      "capturado_em": "2026-11-30T17:42:51-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=aviso_de_privacidade": {
       "hash": "2ea132d5dd9e2910",
       "titulo": "Aviso de Privacidade do Site - Detran SP - SAC",
       "categoria": "Institucional",
       "palavras": 2530,
-      "capturado_em": "2026-11-23T17:05:36-03:00"
+      "capturado_em": "2026-11-30T17:43:05-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/educacao/portal_ead?id=educacao_programas_educativos": {
       "hash": "039cda063640e6d6",
       "titulo": "Programas Educativos - Detran-SP",
       "categoria": "Outros conteudos",
       "palavras": 114,
-      "capturado_em": "2026-09-21T11:53:57-03:00"
+      "capturado_em": "2026-11-30T18:07:15-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos?id=informacoes_renave": {
       "hash": "4ad0dce42dcf8991",
@@ -974,91 +974,91 @@
       "titulo": "Estrutura Organizacional - Detran SP - SAC",
       "categoria": "Institucional",
       "palavras": 135,
-      "capturado_em": "2026-11-23T17:03:14-03:00"
+      "capturado_em": "2026-11-30T17:40:25-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=autoridades_agendas_publicas": {
       "hash": "cf2cd9c3d12cfebc",
       "titulo": "Autoridades e Agendas Públicas - Detran SP - SAC",
       "categoria": "Institucional",
       "palavras": 2351,
-      "capturado_em": "2026-11-23T17:03:23-03:00"
+      "capturado_em": "2026-11-30T17:40:34-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=competencias": {
       "hash": "028b1d67a7c602b7",
       "titulo": "Competências - Detran SP - SAC",
       "categoria": "Institucional",
       "palavras": 413,
-      "capturado_em": "2026-11-23T17:03:23-03:00"
+      "capturado_em": "2026-11-30T17:40:34-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=enderecos_contatos": {
       "hash": "a5a287390aca7bce",
       "titulo": "Endereços e Contatos - Detran SP - SAC",
       "categoria": "Unidades e Atendimento",
       "palavras": 124,
-      "capturado_em": "2026-11-23T17:03:23-03:00"
+      "capturado_em": "2026-11-30T17:40:44-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=seguranca_viaria": {
       "hash": "151d490e0ef04c4c",
       "titulo": "Segurança Viária - Detran SP - SAC",
       "categoria": "Outros conteudos",
       "palavras": 792,
-      "capturado_em": "2026-11-23T17:03:33-03:00"
+      "capturado_em": "2026-11-30T17:40:44-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=perguntas_frequentes_faq": {
-      "hash": "cdbec89d34c203a8",
+      "hash": "1ad5a614af3af246",
       "titulo": "Perguntas Frequentes - Detran SP - SAC",
       "categoria": "Outros conteudos",
-      "palavras": 552,
-      "capturado_em": "2026-11-23T17:03:33-03:00"
+      "palavras": 2100,
+      "capturado_em": "2026-11-30T17:40:44-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=sic": {
       "hash": "00ad503a81f6fc57",
       "titulo": "Serviço de Informação ao Cidadão - SIC - Detran SP - SAC",
       "categoria": "Servicos Digitais",
       "palavras": 332,
-      "capturado_em": "2026-11-23T17:03:33-03:00"
+      "capturado_em": "2026-11-30T17:40:53-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=lgpd": {
       "hash": "d0c7b9676a97b469",
       "titulo": "Lei Geral de Proteção de Dados - LGPD - Detran SP - SAC",
       "categoria": "Institucional",
       "palavras": 111,
-      "capturado_em": "2026-11-23T17:03:45-03:00"
+      "capturado_em": "2026-11-30T17:40:53-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=ouvidoria": {
       "hash": "abe87a005f46aa8a",
       "titulo": "Ouvidoria Detran-SP - Detran SP - SAC",
       "categoria": "Unidades e Atendimento",
       "palavras": 374,
-      "capturado_em": "2026-11-23T17:03:45-03:00"
+      "capturado_em": "2026-11-30T17:40:54-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=sala_imprensa": {
-      "hash": "057e9cbcef14d4be",
+      "hash": "19cfa784fbbdf259",
       "titulo": "Imprensa - Detran SP - SAC",
       "categoria": "Outros conteudos",
-      "palavras": 219,
-      "capturado_em": "2026-11-23T17:03:44-03:00"
+      "palavras": 281,
+      "capturado_em": "2026-11-30T17:41:03-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=servidores_publicos_funcionarios": {
       "hash": "3ea209584fd9b511",
       "titulo": "Servidores e Funcionários Públicos - Detran SP - SAC",
       "categoria": "Outros conteudos",
       "palavras": 157,
-      "capturado_em": "2026-11-23T17:03:54-03:00"
+      "capturado_em": "2026-11-30T17:41:03-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=programas_acoes": {
       "hash": "37273cdbb98da328",
       "titulo": "Programas e Ações - Detran SP - SAC",
       "categoria": "Institucional",
       "palavras": 583,
-      "capturado_em": "2026-11-23T17:03:54-03:00"
+      "capturado_em": "2026-11-30T17:41:03-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=licitacoes_contratacoes_diretas_e_contratos": {
       "hash": "bf960e42e8e2666d",
       "titulo": "Licitações, Contratações Diretas e Contratos - Detran SP - SAC",
       "categoria": "Institucional",
       "palavras": 97,
-      "capturado_em": "2026-11-23T17:03:54-03:00"
+      "capturado_em": "2026-11-30T17:41:12-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=convenios_repasses_transferencias": {
       "hash": "0dc1ccedc3f8755d",
@@ -1072,70 +1072,70 @@
       "titulo": "Dados Abertos - Detran SP - SAC",
       "categoria": "Institucional",
       "palavras": 171,
-      "capturado_em": "2026-11-23T17:04:03-03:00"
+      "capturado_em": "2026-11-30T17:41:13-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=editais_retirada_veiculo": {
-      "hash": "450f848e635ad906",
+      "hash": "c1a42dcb25d9b6d6",
       "titulo": "Editais de Notificação para Retirada de Veículos - Detran SP - SAC",
       "categoria": "Veiculos",
-      "palavras": 905,
-      "capturado_em": "2026-11-23T17:04:03-03:00"
+      "palavras": 878,
+      "capturado_em": "2026-11-30T17:41:22-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=editais_leilao": {
-      "hash": "74308a0ecbbf73b2",
+      "hash": "ce734334e6e066a8",
       "titulo": "Editais de Leilão - Detran SP - SAC",
       "categoria": "Outros conteudos",
-      "palavras": 1057,
-      "capturado_em": "2026-11-23T17:04:12-03:00"
+      "palavras": 1084,
+      "capturado_em": "2026-11-30T17:41:23-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=editais_pos_leilao": {
       "hash": "5ba5c8e17b89b8f0",
       "titulo": "Editais de Notificação Pós-Leilão - Detran SP - SAC",
       "categoria": "Outros conteudos",
       "palavras": 251,
-      "capturado_em": "2026-11-23T17:04:12-03:00"
+      "capturado_em": "2026-11-30T17:41:23-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=leis_decretos": {
-      "hash": "1cbd0e67924c720e",
+      "hash": "24901c841bc42263",
       "titulo": "Leis e Decretos - Detran SP - SAC",
       "categoria": "Legislacao e Atos Normativos",
-      "palavras": 833,
-      "capturado_em": "2026-11-23T17:04:44-03:00"
+      "palavras": 854,
+      "capturado_em": "2026-11-30T17:41:56-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=conselhos_de_transito": {
       "hash": "c1cad3637d3f8aa0",
       "titulo": "Conselhos de Trânsito - Detran SP - SAC",
       "categoria": "Legislacao e Atos Normativos",
       "palavras": 49,
-      "capturado_em": "2026-11-23T17:04:44-03:00"
+      "capturado_em": "2026-11-30T17:42:07-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=orgaos_executivos_de_transito": {
       "hash": "0f9053c091c32e7e",
       "titulo": "Órgãos Executivos de Trânsito - Detran SP - SAC",
       "categoria": "Legislacao e Atos Normativos",
       "palavras": 48,
-      "capturado_em": "2026-11-23T17:04:56-03:00"
+      "capturado_em": "2026-11-30T17:42:07-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=consulta_publica": {
-      "hash": "1b5c32b8b1449ad9",
+      "hash": "6e794d3333ad497e",
       "titulo": "Consultas Públicas - Detran SP - SAC",
       "categoria": "Outros conteudos",
-      "palavras": 387,
-      "capturado_em": "2026-11-23T17:04:56-03:00"
+      "palavras": 421,
+      "capturado_em": "2026-11-30T17:42:09-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=avalicacao_servicos_publicos": {
       "hash": "636f755907f1f42a",
       "titulo": "Avaliação dos Serviços Públicos - Detran SP - SAC",
       "categoria": "Servicos Digitais",
       "palavras": 151,
-      "capturado_em": "2026-11-23T17:04:56-03:00"
+      "capturado_em": "2026-11-30T17:42:18-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=carta_de_servico_consultar_os_agentes_e_empresas_reguladas": {
       "hash": "9bc23eb352c2e3f1",
       "titulo": "Consulta de Agentes Regulados - Detran SP - SAC",
       "categoria": "Servicos Digitais",
       "palavras": 348,
-      "capturado_em": "2026-11-23T17:05:06-03:00"
+      "capturado_em": "2026-11-30T17:42:19-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=consulta_despachantes_credenciados": {
       "hash": "091a09ebc3d9b578",
@@ -1152,46 +1152,46 @@
       "capturado_em": "2026-11-23T17:05:08-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=informacoes_renave": {
-      "hash": "f642f89c239ce1b3",
+      "hash": "19fa92d2385f0ab5",
       "titulo": "Informações RENAVE - Detran SP - SAC",
       "categoria": "Outros conteudos",
-      "palavras": 799,
-      "capturado_em": "2026-11-23T17:05:17-03:00"
+      "palavras": 762,
+      "capturado_em": "2026-11-30T17:42:29-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=noticias_campanhas": {
       "hash": "c88c881f019810a4",
       "titulo": "Notícias e Campanhas - Detran SP - SAC",
       "categoria": "Outros conteudos",
       "palavras": 44,
-      "capturado_em": "2026-11-23T17:05:17-03:00"
+      "capturado_em": "2026-11-30T17:42:29-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=parcerias_educacao_transito": {
       "hash": "2cb74f14d0d423da",
       "titulo": "Parcerias em Educação para o Trânsito - Detran SP - SAC",
       "categoria": "Outros conteudos",
       "palavras": 96,
-      "capturado_em": "2026-11-23T17:05:17-03:00"
+      "capturado_em": "2026-11-30T17:42:40-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=repositorio_educacional": {
       "hash": "255acfa2dc4205cf",
       "titulo": "Repositório Educacional - Detran SP - SAC",
       "categoria": "Outros conteudos",
       "palavras": 204,
-      "capturado_em": "2026-11-23T17:05:26-03:00"
+      "capturado_em": "2026-11-30T17:42:41-03:00"
     },
     "https://www.detran.sp.gov.br/sac/pb/informacoes/canais_de_comunicacao/sac_index?id=segurancaviaria": {
-      "hash": "563f4ac87deb91d8",
+      "hash": "2b16ecab2eb99281",
       "titulo": "Seguranca Viária - Detran SP - SAC",
       "categoria": "Outros conteudos",
       "palavras": 671,
-      "capturado_em": "2026-11-23T17:05:27-03:00"
+      "capturado_em": "2026-11-30T17:42:51-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=custos_pagamentos": {
       "hash": "30bd9cfefedefbdc",
       "titulo": "Valores de taxas e preços publicos do Detran-SP",
       "categoria": "Taxas e Pagamentos",
       "palavras": 70,
-      "capturado_em": "2026-11-23T15:59:20-03:00"
+      "capturado_em": "2026-11-30T16:57:40-03:00"
     },
     "https://www.detran.sp.gov.br/concurso": {
       "hash": "f5da67615b581c22",
@@ -1215,11 +1215,11 @@
       "capturado_em": "2026-11-23T16:19:13-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=carta_de_servico_emplacar_veiculo_0km": {
-      "hash": "079088eb3644cbae",
+      "hash": "3f4125a515e28e0c",
       "titulo": "Emplacar Veículo 0 km",
       "categoria": "Veiculos",
       "palavras": 2986,
-      "capturado_em": "2026-11-23T15:57:10-03:00"
+      "capturado_em": "2026-11-30T16:55:23-03:00"
     },
     "https://www.detran.sp.gov.br/zerokm": {
       "hash": "d0f80683b5204b7b",
@@ -1443,7 +1443,7 @@
       "titulo": "Seu veículo transferido de\nforma rápida e online!",
       "categoria": "Veiculos",
       "palavras": 226,
-      "capturado_em": "2026-11-23T15:56:07-03:00"
+      "capturado_em": "2026-11-30T16:59:51-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos/realizar_licenciamento_anual?id=carta_de_servico_realizar_licenciamento_anual": {
       "hash": "ec89064c91092d82",
@@ -1464,7 +1464,7 @@
       "titulo": "Escolha o serviço certo para o seu caso",
       "categoria": "Veiculos",
       "palavras": 296,
-      "capturado_em": "2026-11-23T15:56:07-03:00"
+      "capturado_em": "2026-11-30T16:59:51-03:00"
     },
     "https://www.detran.sp.gov.br/ciclomotor": {
       "hash": "c416dc2415a06af6",
@@ -1509,11 +1509,11 @@
       "capturado_em": "2026-09-28T12:07:38-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/todos_os_servicos/educacao?id=carta_de_servico_solicitar_e_acompanhar_aprovacao_no_curso_preventivo_de_reciclagem": {
-      "hash": "66682d7a53b0adb0",
+      "hash": "410d72ae6b9a1f45",
       "titulo": "Solicitar e Acompanhar Aprovação no Curso Preventivo de Reciclagem",
       "categoria": "Servicos Digitais",
       "palavras": 411,
-      "capturado_em": "2026-11-23T16:32:16-03:00"
+      "capturado_em": "2026-11-30T17:26:28-03:00"
     },
     "https://www.detran.sp.gov.br/cnhpaulista?id=carta_de_servico_emplacar_veiculo_0km": {
       "hash": "79848a77631ebd83",
@@ -2286,11 +2286,11 @@
       "capturado_em": "2026-11-16T14:37:25-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=noticia&sys_kb_id=1c52e6a33b005f100e1d5921a3e45a59": {
-      "hash": "7a64e0814effebbf",
+      "hash": "e808fffce343a6ac",
       "titulo": "Detran-SP entra na reta final do maior ciclo de leilões de sua história",
       "categoria": "Outros conteudos",
-      "palavras": 461,
-      "capturado_em": "2026-11-23T16:01:29-03:00"
+      "palavras": 473,
+      "capturado_em": "2026-11-30T16:59:34-03:00"
     },
     "https://www.detran.sp.gov.br/tdv?id=carta_de_servico_solicitar_placa_do_veiculo": {
       "hash": "70325a4d659ad36b",
@@ -2342,11 +2342,11 @@
       "capturado_em": "2026-11-23T16:48:46-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=noticia&sys_kb_id=166618a62b9cd750a738f1251991bf12": {
-      "hash": "561d9ed0eaadb306",
+      "hash": "7f64580650e7a872",
       "titulo": "Detran-SP abre inscrições para Curso de Reciclagem com turma extra em novembro",
       "categoria": "Outros conteudos",
-      "palavras": 480,
-      "capturado_em": "2026-11-23T16:01:30-03:00"
+      "palavras": 492,
+      "capturado_em": "2026-11-30T16:59:35-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servico/veiculo/solicitar_cartao_idoso_para_estacionamento_vaga_especial?id=carta_de_servico_solicitar_cartao_idoso_para_estacionamento_vaga_especial": {
       "hash": "ac3f159b6e1697e5",
@@ -2363,11 +2363,11 @@
       "capturado_em": "2026-11-16T13:48:59-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/veiculos?id=carta_servico_pagar_vistoria_veicular": {
-      "hash": "0cd596bd0916db6a",
+      "hash": "9d69e235ba2feae0",
       "titulo": "Pagar Vistoria Veicular",
       "categoria": "Veiculos",
-      "palavras": 1627,
-      "capturado_em": "2026-11-23T16:14:55-03:00"
+      "palavras": 136,
+      "capturado_em": "2026-11-30T17:13:28-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servico/veiculos/realizar_licenciamento_anual?id=carta_de_servico_emplacar_veiculo_0km": {
       "hash": "25e12ea64b773327",
@@ -2377,11 +2377,11 @@
       "capturado_em": "2026-11-09T15:00:06-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=noticia&sys_kb_id=45bc01342b201b54d312fa334391bf0b": {
-      "hash": "45b1325c650d4c61",
+      "hash": "52b25414945e6fa9",
       "titulo": "Detran-SP capacita gestores municipais para fortalecer fiscalização preventiva no trânsito",
       "categoria": "Outros conteudos",
-      "palavras": 761,
-      "capturado_em": "2026-11-23T16:01:29-03:00"
+      "palavras": 773,
+      "capturado_em": "2026-11-30T16:59:22-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servico/veiculo/pesquisar_por_pecas_ou_numero_de_etiqueta?id=carta_de_servico_solicitar_pesquisar_por_pecas_ou_numero_de_etiqueta": {
       "hash": "8f52d806ba3990be",
@@ -2430,7 +2430,7 @@
       "titulo": "Aplicativos - Detran-SP",
       "categoria": "Servicos Digitais",
       "palavras": 206,
-      "capturado_em": "2026-11-23T16:53:48-03:00"
+      "capturado_em": "2026-11-30T17:30:46-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/regulacao/normas?id=carta_de_servico_realizar_inscricao_para_curso_especializado_de_motofrete": {
       "hash": "9c174bf62c6d2304",
@@ -2444,14 +2444,14 @@
       "titulo": "Liberação em minutos, agora com\nmais gente, mais veículos e mais segurança.",
       "categoria": "Veiculos",
       "palavras": 86,
-      "capturado_em": "2026-11-23T15:55:57-03:00"
+      "capturado_em": "2026-11-30T16:59:42-03:00"
     },
     "https://www.detran.sp.gov.br/detransp?id=noticia&sys_kb_id=02b08adffba81b909331f1b95eefdc66": {
-      "hash": "685974bcabfb5b37",
+      "hash": "8e49165cb20ac8e8",
       "titulo": "Detran-SP é vencedor do Prêmio Parque da Mobilidade Urbana com o Programa Respeito à Vida",
       "categoria": "Outros conteudos",
-      "palavras": 561,
-      "capturado_em": "2026-11-23T16:01:18-03:00"
+      "palavras": 573,
+      "capturado_em": "2026-11-30T16:59:23-03:00"
     },
     "https://www.detran.sp.gov.br/detransp/pb/servicos/habilitacao?id=segurancaviaria": {
       "hash": "e26611cf1446fd63",
@@ -2767,6 +2767,27 @@
       "categoria": "Veiculos",
       "palavras": 236,
       "capturado_em": "2026-11-23T16:49:49-03:00"
+    },
+    "https://www.detran.sp.gov.br/detransp?id=noticia&sys_kb_id=4e54e5213bb8dbd8d799ac9693e45a92": {
+      "hash": "1dbaa1d284eeb049",
+      "titulo": "Projetos do Governo de São Paulo recebem reconhecimento no Prêmio Senatran 2026 por iniciativas de gestão e educação para o trânsito",
+      "categoria": "Outros conteudos",
+      "palavras": 616,
+      "capturado_em": "2026-11-30T16:59:21-03:00"
+    },
+    "https://www.detran.sp.gov.br/detransp/pb/educacao/campanhas?id=segurancaviaria": {
+      "hash": "e26611cf1446fd63",
+      "titulo": "Seguranca Viária - Detran-SP",
+      "categoria": "Outros conteudos",
+      "palavras": 671,
+      "capturado_em": "2026-11-30T18:11:03-03:00"
+    },
+    "https://www.detran.sp.gov.br/detransp/pb/educacao/programas_educativos?id=carta_de_servico_solicitar_relatorio_de_aulas_teoricas_e_praticas": {
+      "hash": "3f7525101f8c4d2e",
+      "titulo": "Solicitar Relatório de Aulas Teóricas e Práticas - Detran-SP",
+      "categoria": "Servicos Digitais",
+      "palavras": 275,
+      "capturado_em": "2026-11-30T18:16:58-03:00"
     }
   }
 }
